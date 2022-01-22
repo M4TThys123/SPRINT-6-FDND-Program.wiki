@@ -12,6 +12,7 @@ Matthijs: ik heb een schets gemaakt voor de semester pagina.
 
 Nandita: Ik heb schetsen gemaakt voor de semester en sprint pagina. Ook heb ik carousel opties getekend voor de studentewerk en semesters. Tijdens het  schetsen heb ik voornamelijk de focus gelegd op het splitsen van de content omdat dit in de huidig pagina in een blok staat. Door gebruik te maken van sections/blokken wil ik meer onderscheid maken tussen onderwerpen. Fdnd heeft nu 4 kleuren in de huidige styleguide, ik heb in mijn  ontwerp een extra kleur toegevoegd om meer afwisseling in kleur te maken. Ik heb dit getest op kleur contrast ivm accessibility.
 ![](https://github.com/M4TThys123/the-startup-fdnd-program/blob/sprint/color%20a11y%20check%20.png)
+[bron](https://webaim.org/resources/contrastchecker/)
 
 
 
@@ -28,4 +29,4 @@ Studenten hanteren bij het uitvoeren van een leertaak de fasering uit de Scrum w
 2. [Ontwerpen](https://github.com/M4TThys123/the-startup-fdnd-program/wiki/%F0%9F%96%8C%EF%B8%8F-Ontwerpen)
 3. [Bouwen](https://github.com/M4TThys123/the-startup-fdnd-program/wiki/%F0%9F%94%A8-Bouwen)
 4. [Integreren](https://github.com/M4TThys123/the-startup-fdnd-program/wiki/%F0%9F%91%A8%F0%9F%8F%BC%E2%80%8D%F0%9F%92%BB-Integreren)
-5. [Testen](https://github.com/M4TThys123/the-startup-fdnd-program/wiki/%
+5. [Testen](https://github.com/M4TThys123/the-startup-fdnd-program/wiki/%)
