@@ -1,4 +1,4 @@
-# 👀 Analyseren
+
 In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voeren en formuleer je een aantal uitgangspunten waar je ontwerp aan moet voldoen. Grip krijgen op een taak door gesprekken met een opdrachtgever, schrijven van een debriefing, maken van een todo lijst, inventarisatie van bestaande informatie, overzicht creëren, plannen, definition of done etc. Bij analyse hoort bijvoorbeeld briefing, debriefing, planning  en functionaliteiten beschrijven, job stories schrijven en burnpoints bepalen. 
 
 ## Situatie schets
