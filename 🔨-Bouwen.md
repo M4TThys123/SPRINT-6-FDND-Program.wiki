@@ -7,7 +7,8 @@
 * [💯 Benodigheden Section](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues/14)
 
 ### 🏋️‍♂️ Matthijs Taken:
-* [🧭 Navigation](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues/2)
+* carousel
+*semester page 
 
 
 ## 💻 Code Conventions
@@ -34,8 +35,6 @@ Toepassen van webtechnologie (HTML, CSS, JS), gebruik van tooling, werken volgen
 
 HTML, CSS, JS beheersen. Ontwikkelmethodes inzetten. Atomic design. 
 
--
-
 
 
 
@@ -43,9 +42,8 @@ HTML, CSS, JS beheersen. Ontwikkelmethodes inzetten. Atomic design.
 
 Studenten hanteren bij het uitvoeren van een leertaak de fasering uit de Scrum werkwijze, de development lifecycle kent de volgende stappen:
 
-1. [Analyseren](analyseren.md)
-2. [Ontwerpen](ontwerpen.md)
-3. [Bouwen](bouwen.md)
-4. [Integreren](integreren.md)
-5. [Testen](testen.md)
-
+1. [Analyseren](https://github.com/M4TThys123/the-startup-fdnd-program/wiki/%F0%9F%91%80-Analyseren)
+2. [Ontwerpen](https://github.com/M4TThys123/the-startup-fdnd-program/wiki/%F0%9F%96%8C%EF%B8%8F-Ontwerpen)
+3. [Bouwen](https://github.com/M4TThys123/the-startup-fdnd-program/wiki/%F0%9F%94%A8-Bouwen)
+4. [Integreren](https://github.com/M4TThys123/the-startup-fdnd-program/wiki/%F0%9F%91%A8%F0%9F%8F%BC%E2%80%8D%F0%9F%92%BB-Integreren)
+5. [Testen](https://github.com/M4TThys123/the-startup-fdnd-program/wiki/%E2%9C%85-Testen)
