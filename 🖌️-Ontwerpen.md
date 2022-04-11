@@ -8,8 +8,6 @@ De fdnd programma bestaat uit 2 delen, de semester pagina en de sprint pagina's.
 ![](https://github.com/M4TThys123/the-startup-fdnd-program/blob/sprint/Sketch%20nandita%201.png)
 ![](https://github.com/M4TThys123/the-startup-fdnd-program/blob/sprint/sketch%20nandita%202.png)
 
-Matthijs: ik heb een schets gemaakt voor de semester pagina. 
-
 Nandita: Ik heb schetsen gemaakt voor de semester en sprint pagina. Ook heb ik carousel opties getekend voor de studentewerk en semesters. Tijdens het  schetsen heb ik voornamelijk de focus gelegd op het splitsen van de content omdat dit in de huidig pagina in een blok staat. Door gebruik te maken van sections/blokken wil ik meer onderscheid maken tussen onderwerpen. Fdnd heeft nu 4 kleuren in de huidige styleguide, ik heb in mijn  ontwerp een extra kleur toegevoegd om meer afwisseling in kleur te maken. Ik heb dit getest op kleur contrast ivm accessibility.
 ![](https://github.com/M4TThys123/the-startup-fdnd-program/blob/sprint/color%20a11y%20check%20.png)
 [bron](https://webaim.org/resources/contrastchecker/)
